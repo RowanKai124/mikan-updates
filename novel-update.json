@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.1",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v2.1/NovelWriter-v2.1.apk",
-  "notes": "阅读引擎重做 v2.1：分页预排版缓存、滑动翻页动画、排版五维（字号行距段距缩进边距）、翻页/滚动双模式、音量键翻页、页眉页脚时间页码进度，修深色/护眼主题文字看不清。数据保留。"
+  "versionCode": 25,
+  "versionName": "2.2",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v2.2/NovelWriter-v2.2.apk",
+  "notes": "v2.2：书架点一本书直接进阅读续读，不用再点一次阅读；阅读页内直接编辑当前章（章名正文、自动保存、取消恢复、完成回原页）。详情改字删除在长按菜单。数据保留。"
 }
