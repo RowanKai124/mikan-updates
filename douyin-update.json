@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/douyin-v1.6/DouyinParser-v1.6.apk",
-  "notes": "新增悬浮球：刷抖音复制链接，点悬浮球自动解析并按画质设置下载，不用切 App。设置里开启悬浮球。"
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/douyin-v1.7/DouyinParser-v1.7.apk",
+  "notes": "界面全面重做：液态玻璃悬浮导航栏、极光渐变背景、玻璃拟态卡片、全套流畅动画，悬浮球也换新装。功能不变。"
 }
