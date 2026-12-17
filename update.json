@@ -1,6 +1,6 @@
 {
-  "versionCode": 107,
-  "versionName": "1.1.0-rowan8",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/rowan8/Mikan-Rowan-1.1.0-rowan8.apk",
-  "notes": "设置优化：一键性能档、内存显示、测速按钮"
+  "versionCode": 108,
+  "versionName": "1.1.0-rowan9",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/rowan9/Mikan-Rowan-1.1.0-rowan9.apk",
+  "notes": "更新地址写死，以后 App 内一键更新"
 }
