@@ -1,6 +1,6 @@
 {
-  "versionCode": 112,
-  "versionName": "1.1.0-rowan13",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/rowan13/Mikan-Rowan-1.1.0-rowan13.apk",
-  "notes": "切导航后台锁屏不断生成、边写边存不丢稿"
+  "versionCode": 113,
+  "versionName": "1.1.0-rowan14",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/rowan14/Mikan-Rowan-1.1.0-rowan14.apk",
+  "notes": "模型自动加载提速、更新多连接+国内镜像、生成自动滚动"
 }
