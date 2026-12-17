@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "2.0",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v2.0/NovelWriter-v2.0.apk",
-  "notes": "整体换壳 v2.0：C液态玻璃浅色界面，导航改书架/创作/找书/我的（实色白胶囊看得清），书架继续阅读大卡+三列图案封面网格，创作加题材/每章字数/人物设定/灵感/最近创作，找书独立页加分类与热门排行，阅读全屏沉浸透明工具栏且更流畅。数据和10本预置书保留。"
+  "versionCode": 24,
+  "versionName": "2.1",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v2.1/NovelWriter-v2.1.apk",
+  "notes": "阅读引擎重做 v2.1：分页预排版缓存、滑动翻页动画、排版五维（字号行距段距缩进边距）、翻页/滚动双模式、音量键翻页、页眉页脚时间页码进度，修深色/护眼主题文字看不清。数据保留。"
 }
