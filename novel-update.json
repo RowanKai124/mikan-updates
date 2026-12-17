@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "3.4",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.4/NovelWriter-v3.4.apk",
-  "notes": "v3.4：选中状态统一：标签筛选、每章字数、听书音色/语速、阅读版式、每日目标等选中项不再只靠颜色区分，选中的带 ✓ 和蓝紫渐变、微微浮起；书架网格/列表、本地/云端引擎两个二选一改成分段控件（一根轨道里滑动的那种样子）。数据保留，同签名覆盖。"
+  "versionCode": 38,
+  "versionName": "3.5",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.5/NovelWriter-v3.5.apk",
+  "notes": "v3.5：触控热区补齐：阅读页工具栏按钮、书卡和章节的 ⋯ 按钮、编辑器键盘上方工具条，之前有几处只有 42-44dp、容易点偏，现在全部至少 48dp；A-/A+ 不再又矮又窄。底部导航选中项等补了读屏说明。数据保留，同签名覆盖。"
 }
