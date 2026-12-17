@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "2.4",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v2.4/NovelWriter-v2.4.apk",
-  "notes": "v2.4：长按真修（常凯：没有见长按）：自研380ms长按检测+震动+24dp容差，子View不再吃触控；书架网格/列表、章节行、阅读目录每处加可见⋯菜单按钮兜底；阅读长按一句话直接弹菜单（划线笔记/复制/编辑这一章/取消选中），按到段落间隙自动吸附最近段；编辑工具条加选字菜单兜底。数据保留。"
+  "versionCode": 29,
+  "versionName": "2.6",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v2.6/NovelWriter-v2.6.apk",
+  "notes": "v2.6：段落原地编辑（常凯：阅读页面编辑这个字或者一段话，改完继续阅读）：长按一段话选编辑这一段/改这个字，只显示这一段的底部编辑面板贴键盘上方，光标落点准确、可选中这个字/这句/全段，自动保存、取消恢复原段、编辑前存历史版可回滚，完成原地重排版停在同一页同一句继续读，不跳整章；点章名原地改章名；呼出栏编辑段落为默认，整章编辑保留为次要入口。数据保留。"
 }
