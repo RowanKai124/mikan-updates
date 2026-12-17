@@ -1,6 +1,6 @@
 {
-  "versionCode": 110,
-  "versionName": "1.1.0-rowan11",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/rowan11/Mikan-Rowan-1.1.0-rowan11.apk",
-  "notes": "界面美化、下载暂停、成人向扩到12个共57模型、介绍重写"
+  "versionCode": 111,
+  "versionName": "1.1.0-rowan12",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/rowan12/Mikan-Rowan-1.1.0-rowan12.apk",
+  "notes": "修复更新下载空文件、模型下载提速"
 }
