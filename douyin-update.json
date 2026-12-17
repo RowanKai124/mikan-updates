@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
+  "versionCode": 9,
   "versionName": "1.7",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/douyin-v1.7/DouyinParser-v1.7.apk",
-  "notes": "界面全面重做：液态玻璃悬浮导航栏、极光渐变背景、玻璃拟态卡片、全套流畅动画，悬浮球也换新装。功能不变。"
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/douyin-v1.8/DouyinParser-v1.8.apk",
+  "notes": "深度打磨：液态玻璃真毛玻璃导航、空状态/失败状态玻璃化、动画逐项核实、解析并行探测提速、下载重试与取消、批量失败重试、封面缓存防卡顿。"
 }
