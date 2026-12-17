@@ -1,0 +1,107 @@
+name: 清理旧版
+
+# 每发一个新 release 就跑一次：按 tag 前缀分 App（rowan12 -> rowan，
+# douyin-v1.8 -> douyin，以后新 App 的前缀自动识别），
+# 每个 App 只留最新 3 版，多余的旧 release 连同 tag 一起删。
+# 触发本次任务的那个 release 永远不删。
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cleanup-old-releases
+  cancel-in-progress: false
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const KEEP = 3;
+            const { owner, repo } = context.repo;
+            const triggerId = context.payload.release?.id ?? null;
+
+            // tag -> App 前缀：去掉尾部版本号
+            // rowan12 -> rowan；douyin-v1.8 -> douyin；ban-ni-liao-ck7 -> ban-ni-liao-ck
+            function appPrefix(tag) {
+              let m = tag.match(/^(.+?)[-_]v?\d+(?:\.\d+)*(?:[-_].*)?$/i);
+              if (m) return m[1].toLowerCase();
+              m = tag.match(/^([A-Za-z][A-Za-z_-]*?)\d+$/);
+              if (m) return m[1].replace(/[-_]$/, '').toLowerCase();
+              return tag.toLowerCase();
+            }
+
+            const releases = await github.paginate(
+              github.rest.repos.listReleases,
+              { owner, repo, per_page: 100 }
+            );
+
+            // 草稿不算数、也不删
+            const published = releases.filter(r => !r.draft);
+
+            const groups = new Map();
+            for (const r of published) {
+              const key = appPrefix(r.tag_name);
+              if (!groups.has(key)) groups.set(key, []);
+              groups.get(key).push(r);
+            }
+
+            let failures = 0;
+            for (const [app, list] of groups) {
+              // 最新在前：按发布时间，相同再按 id
+              list.sort((a, b) => {
+                const ta = Date.parse(a.published_at || a.created_at) || 0;
+                const tb = Date.parse(b.published_at || b.created_at) || 0;
+                return tb - ta || b.id - a.id;
+              });
+
+              const keep = list.slice(0, KEEP);
+              // 触发本次任务的 release 永远保留，哪怕它不在最新 3 个里
+              if (triggerId && !keep.some(r => r.id === triggerId)) {
+                const trig = list.find(r => r.id === triggerId);
+                if (trig) keep.push(trig);
+              }
+              const keepIds = new Set(keep.map(r => r.id));
+              const toDelete = list.filter(r => !keepIds.has(r.id));
+
+              core.info(
+                `[${app}] 共 ${list.length} 版，保留: ` +
+                keep.map(r => r.tag_name).join(', ') +
+                (toDelete.length
+                  ? `；删除: ${toDelete.map(r => r.tag_name).join(', ')}`
+                  : '；无可删')
+              );
+
+              for (const r of toDelete) {
+                try {
+                  await github.rest.repos.deleteRelease({
+                    owner, repo, release_id: r.id,
+                  });
+                  core.info(`已删 release ${r.tag_name}`);
+                } catch (e) {
+                  failures++;
+                  core.warning(`删 release ${r.tag_name} 失败: ${e.message}，跳过它的 tag`);
+                  continue;
+                }
+                try {
+                  await github.rest.git.deleteRef({
+                    owner, repo, ref: `tags/${r.tag_name}`,
+                  });
+                  core.info(`已删 tag ${r.tag_name}`);
+                } catch (e) {
+                  // tag 可能已不存在，不算失败
+                  core.warning(`删 tag ${r.tag_name} 未成功（可能已不存在）: ${e.message}`);
+                }
+              }
+            }
+
+            if (failures > 0) {
+              core.setFailed(`${failures} 个旧 release 删除失败，见上面日志`);
+            }
