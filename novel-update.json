@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "2.7",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v2.7/NovelWriter-v2.7.apk",
-  "notes": "v2.7：听书后台播放（锁屏也能听）：播放器搬进前台服务，息屏、锁屏、切到别的 App 都继续听，通知栏和锁屏可暂停/继续/上一章/下一章/停止，耳机线控也能控制；阅读页听书按钮改听书/暂停/继续三态，长按停止；云端语音提前合成下一段，段与段之间不再静默等待；听完一章自动听下一章并同步续读位置；来电自动暂停、挂断自动继续，拔耳机自动暂停；系统声兜底播完按钮正确复位。数据保留，同签名覆盖。"
+  "versionCode": 31,
+  "versionName": "2.8",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v2.8/NovelWriter-v2.8.apk",
+  "notes": "v2.8：同步小说：书架新增「同步小说」入口，粘贴 Muse 给的同步链接（打开页面自动填剪贴板里的链接）点开始同步，新书直接进书架；也可从文件导入同步包。重复同步不产生重复书，只补新章、更新你没改过的章；你改过的章绝不覆盖，包里的新版存进章节历史并报冲突数；回收站里的书不会被同步复活；阅读进度、书签、划线、标签都不动。同步失败会直白说明原因、书架不改动。数据保留，同签名覆盖。"
 }
