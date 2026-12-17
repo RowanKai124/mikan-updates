@@ -1,6 +1,6 @@
 {
-  "versionCode": 113,
-  "versionName": "1.1.0-rowan14",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/rowan14/Mikan-Rowan-1.1.0-rowan14.apk",
-  "notes": "模型自动加载提速、更新多连接+国内镜像、生成自动滚动"
+  "versionCode": 114,
+  "versionName": "1.1.0-rowan15",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/rowan15/Mikan-Rowan-1.1.0-rowan15.apk",
+  "notes": "续写风格统一、加载生成提速、自动查更新弹窗、设置整理"
 }
