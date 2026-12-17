@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "3.6",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.6/NovelWriter-v3.6.apk",
-  "notes": "v3.6：排版层级统一：全 App 一套字阶，最小字号 12sp（阅读页页眉页脚、页内编辑统计之前 11sp），说明文字行距从 1.25 放宽到 1.45 不再挤成一团，标题行距收紧；输入框提示字之前太淡看不清，现在加深；字数、百分比等数字改等宽，变化时不左右跳。数据保留，同签名覆盖。"
+  "versionCode": 40,
+  "versionName": "3.7",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.7/NovelWriter-v3.7.apk",
+  "notes": "v3.7：忙碌状态统一：同步、找书搜索、加入书架、生成封面/插图、检查更新，忙的时候按钮统一变淡、压平、文案变成「同步中…/搜索中…」等说明正在干什么，忙时点按不再有假反馈，好了自动恢复原样。数据保留，同签名覆盖。"
 }
