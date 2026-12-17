@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "3.3",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.3/NovelWriter-v3.3.apk",
-  "notes": "v3.3：设置页滑杆统一：六处滑杆（每章字数/创意温度/线程数/上下文长度/正文字号/听书语速）不再是系统默认的深色把手灰轨道，换成和进度条同一套的圆角渐变轨道+白把手蓝描边；数值变成蓝色胶囊，拖动时放大、每过一格轻震一下，轨道两端标清最小最大值。数据保留，同签名覆盖。"
+  "versionCode": 37,
+  "versionName": "3.4",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.4/NovelWriter-v3.4.apk",
+  "notes": "v3.4：选中状态统一：标签筛选、每章字数、听书音色/语速、阅读版式、每日目标等选中项不再只靠颜色区分，选中的带 ✓ 和蓝紫渐变、微微浮起；书架网格/列表、本地/云端引擎两个二选一改成分段控件（一根轨道里滑动的那种样子）。数据保留，同签名覆盖。"
 }
