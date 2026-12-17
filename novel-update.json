@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "3.9",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.9/NovelWriter-v3.9.apk",
-  "notes": "v3.9：音量键翻页换成真开关，整行能点、把手会滑、点完不再整页闪一下；字号中间的数字不再装成按钮。数据保留，同签名覆盖。"
+  "versionCode": 43,
+  "versionName": "4.0",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.0/NovelWriter-v4.0.apk",
+  "notes": "v4.0：三处搜索框换成真搜索栏——放大镜、打字后出现一键清除、键盘搜索键直接搜，不用再一个字一个字删。数据保留，同签名覆盖。"
 }
