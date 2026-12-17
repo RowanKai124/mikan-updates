@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "3.2",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.2/NovelWriter-v3.2.apk",
-  "notes": "v3.2：弹层与输入焦点：所有弹层主按钮改白字（旧版深墨字压蓝紫渐变看不清、像禁用），换字体选中行改白字（旧版说明和已用标记蓝字压蓝底看不见）；弹层顶部横条真能按住下滑关闭，滑一点松手弹回；正在输入的框有蓝色焦点环+白底，一眼找得到；提示条会被读屏播报。数据保留，同签名覆盖。"
+  "versionCode": 36,
+  "versionName": "3.3",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.3/NovelWriter-v3.3.apk",
+  "notes": "v3.3：设置页滑杆统一：六处滑杆（每章字数/创意温度/线程数/上下文长度/正文字号/听书语速）不再是系统默认的深色把手灰轨道，换成和进度条同一套的圆角渐变轨道+白把手蓝描边；数值变成蓝色胶囊，拖动时放大、每过一格轻震一下，轨道两端标清最小最大值。数据保留，同签名覆盖。"
 }
