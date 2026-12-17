@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "3.8",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.8/NovelWriter-v3.8.apk",
-  "notes": "v3.8：提示条分三态：失败是红边+警告标，停留更久够看清原因；成功是绿边+对勾；普通提示不变。一眼分清是好事还是坏事。数据保留，同签名覆盖。"
+  "versionCode": 42,
+  "versionName": "3.9",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.9/NovelWriter-v3.9.apk",
+  "notes": "v3.9：音量键翻页换成真开关，整行能点、把手会滑、点完不再整页闪一下；字号中间的数字不再装成按钮。数据保留，同签名覆盖。"
 }
