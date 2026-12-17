@@ -2,5 +2,5 @@
   "versionCode": 9,
   "versionName": "1.8",
   "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/douyin-v1.8/DouyinParser-v1.8.apk",
-  "notes": "深度打磨：液态玻璃真毛玻璃导航、空状态/失败状态玻璃化、动画逐项核实、解析并行探测提速、下载重试与取消、批量失败重试、封面缓存防卡顿。"
+  "notes": "深度打磨：液态玻璃真毛玻璃导航、空状态/失败状态玻璃化、动画逐项核实、解析并行探测提速、下载重试与取消、批量失败重试、封面缓存防卡顿、横屏/小屏限宽适配、长标题作者省略、悬浮球旋转不丢位。"
 }
