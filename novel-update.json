@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "2.6",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v2.6/NovelWriter-v2.6.apk",
-  "notes": "v2.6：段落原地编辑（常凯：阅读页面编辑这个字或者一段话，改完继续阅读）：长按一段话选编辑这一段/改这个字，只显示这一段的底部编辑面板贴键盘上方，光标落点准确、可选中这个字/这句/全段，自动保存、取消恢复原段、编辑前存历史版可回滚，完成原地重排版停在同一页同一句继续读，不跳整章；点章名原地改章名；呼出栏编辑段落为默认，整章编辑保留为次要入口。数据保留。"
+  "versionCode": 30,
+  "versionName": "2.7",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v2.7/NovelWriter-v2.7.apk",
+  "notes": "v2.7：听书后台播放（锁屏也能听）：播放器搬进前台服务，息屏、锁屏、切到别的 App 都继续听，通知栏和锁屏可暂停/继续/上一章/下一章/停止，耳机线控也能控制；阅读页听书按钮改听书/暂停/继续三态，长按停止；云端语音提前合成下一段，段与段之间不再静默等待；听完一章自动听下一章并同步续读位置；来电自动暂停、挂断自动继续，拔耳机自动暂停；系统声兜底播完按钮正确复位。数据保留，同签名覆盖。"
 }
