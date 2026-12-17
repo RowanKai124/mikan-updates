@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.16",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v1.16/NovelWriter-v1.16.apk",
-  "notes": "新增 App 内一键更新（设置页检查更新，下载后验签名再安装）；界面文字可改、阅读全屏透明工具栏、换字体。"
+  "versionCode": 19,
+  "versionName": "1.18",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v1.18/NovelWriter-v1.18.apk",
+  "notes": "导航提亮看得清、预置10本书、切页带方向滑动、搜索筛选不再整页闪、选中图标有反馈。"
 }
