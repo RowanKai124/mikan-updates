@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/douyin-v1.5/DouyinParser-v1.5.apk",
-  "notes": "一键更新、剪贴板识别、批量解析、视频预览、下载管理、历史搜索删除、画质设置（最高画质/省流量）"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/douyin-v1.6/DouyinParser-v1.6.apk",
+  "notes": "新增悬浮球：刷抖音复制链接，点悬浮球自动解析并按画质设置下载，不用切 App。设置里开启悬浮球。"
 }
