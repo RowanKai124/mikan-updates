@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "3.7",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.7/NovelWriter-v3.7.apk",
-  "notes": "v3.7：忙碌状态统一：同步、找书搜索、加入书架、生成封面/插图、检查更新，忙的时候按钮统一变淡、压平、文案变成「同步中…/搜索中…」等说明正在干什么，忙时点按不再有假反馈，好了自动恢复原样。数据保留，同签名覆盖。"
+  "versionCode": 41,
+  "versionName": "3.8",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.8/NovelWriter-v3.8.apk",
+  "notes": "v3.8：提示条分三态：失败是红边+警告标，停留更久够看清原因；成功是绿边+对勾；普通提示不变。一眼分清是好事还是坏事。数据保留，同签名覆盖。"
 }
