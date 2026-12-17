@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "3.1",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.1/NovelWriter-v3.1.apk",
-  "notes": "v3.1：加载与进度统一：阅读/写作/模型下载进度换成圆角渐变条（不再是方头系统条），下载进度平滑推进；同步小说和找书搜索时加扫光进度条配阶段文案，不报假百分比；搜索和加入书架防重复点，不会重复下载出两本书。数据保留，同签名覆盖。"
+  "versionCode": 35,
+  "versionName": "3.2",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.2/NovelWriter-v3.2.apk",
+  "notes": "v3.2：弹层与输入焦点：所有弹层主按钮改白字（旧版深墨字压蓝紫渐变看不清、像禁用），换字体选中行改白字（旧版说明和已用标记蓝字压蓝底看不见）；弹层顶部横条真能按住下滑关闭，滑一点松手弹回；正在输入的框有蓝色焦点环+白底，一眼找得到；提示条会被读屏播报。数据保留，同签名覆盖。"
 }
