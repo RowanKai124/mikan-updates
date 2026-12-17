@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.19",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v1.19/NovelWriter-v1.19.apk",
-  "notes": "检查更新挪到设置页最顶部、打开App自动检查新版弹窗一键更新（频率可选每次打开/每天/手动）、关于处也保留入口。"
+  "versionCode": 21,
+  "versionName": "1.20",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v1.20/NovelWriter-v1.20.apk",
+  "notes": "底部导航栏改实色不透明：深色胶囊底+亮描边、选中金色药丸、图标文字加亮加大，书卡不再透出来；内容底部留白加大。"
 }
