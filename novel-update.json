@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "2.9",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v2.9/NovelWriter-v2.9.apk",
-  "notes": "v2.9：听书跟读：阅读页听书时，正在读的句子暖色高亮加下划线，读到下一页自动翻页，听完一章自动进下一章并带着页面走；你手动翻页后15秒内不抢页，长按选字时也不抢。云端音色按播放进度估算当前句，系统声用系统回调定位。数据保留，同签名覆盖。"
+  "versionCode": 33,
+  "versionName": "3.0",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.0/NovelWriter-v3.0.apk",
+  "notes": "v3.0：空状态统一打磨：书架为空、搜不到书、没有章节、没有书签划线、没有历史版本、回收站为空，六处都换成同一套图标圆盘+标题+指引+下一步按钮（清除筛选/新增一章/回阅读页/回书架），不再是一行灰字。数据保留，同签名覆盖。"
 }
