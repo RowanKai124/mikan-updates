@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "2.3",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v2.3/NovelWriter-v2.3.apk",
-  "notes": "v2.3：编辑重做（按番茄/阅文作家助手、橙瓜好好码字）：所见即所得排版、键盘上方工具条（撤销重做/段落移动新建删除/一键排版/查找替换/快捷短语/AI续写改写扩写润色错字检查/目录大纲人物伏笔/历史回滚/码字统计目标日历/随机取名）、选中浮动菜单、光标记忆、实时自动保存。阅读页内与独立编辑器统一。数据保留。"
+  "versionCode": 27,
+  "versionName": "2.4",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v2.4/NovelWriter-v2.4.apk",
+  "notes": "v2.4：长按真修（常凯：没有见长按）：自研380ms长按检测+震动+24dp容差，子View不再吃触控；书架网格/列表、章节行、阅读目录每处加可见⋯菜单按钮兜底；阅读长按一句话直接弹菜单（划线笔记/复制/编辑这一章/取消选中），按到段落间隙自动吸附最近段；编辑工具条加选字菜单兜底。数据保留。"
 }
