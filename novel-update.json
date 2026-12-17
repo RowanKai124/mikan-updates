@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "4.2",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.2/NovelWriter-v4.2.apk",
-  "notes": "v4.2：确认弹层按钮写清动作——回滚、移到回收站、全部替换不再顶着红字「删除」，红色只给真删了找不回来的操作。数据保留，同签名覆盖。"
+  "versionCode": 46,
+  "versionName": "4.3",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.3/NovelWriter-v4.3.apk",
+  "notes": "v4.3：必填框空着点提交时，框本身变红、轻晃并自动聚焦，不再只有一闪而过的提示；打字后自动恢复。数据保留，同签名覆盖。"
 }
