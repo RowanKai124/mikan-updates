@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "4.1",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.1/NovelWriter-v4.1.apk",
-  "notes": "v4.1：长按菜单换成菜单行——左对齐好扫、右边有箭头，删除/移到回收站变红并用分隔线隔开，不会再跟普通操作长一个样。数据保留，同签名覆盖。"
+  "versionCode": 45,
+  "versionName": "4.2",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.2/NovelWriter-v4.2.apk",
+  "notes": "v4.2：确认弹层按钮写清动作——回滚、移到回收站、全部替换不再顶着红字「删除」，红色只给真删了找不回来的操作。数据保留，同签名覆盖。"
 }
