@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "3.5",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.5/NovelWriter-v3.5.apk",
-  "notes": "v3.5：触控热区补齐：阅读页工具栏按钮、书卡和章节的 ⋯ 按钮、编辑器键盘上方工具条，之前有几处只有 42-44dp、容易点偏，现在全部至少 48dp；A-/A+ 不再又矮又窄。底部导航选中项等补了读屏说明。数据保留，同签名覆盖。"
+  "versionCode": 39,
+  "versionName": "3.6",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v3.6/NovelWriter-v3.6.apk",
+  "notes": "v3.6：排版层级统一：全 App 一套字阶，最小字号 12sp（阅读页页眉页脚、页内编辑统计之前 11sp），说明文字行距从 1.25 放宽到 1.45 不再挤成一团，标题行距收紧；输入框提示字之前太淡看不清，现在加深；字数、百分比等数字改等宽，变化时不左右跳。数据保留，同签名覆盖。"
 }
