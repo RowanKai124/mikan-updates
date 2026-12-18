@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "4.8",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.8/NovelWriter-v4.8.apk",
-  "notes": "v4.8：到头了看得出来了——第一章的「上一章」、最后一章的「下一章」、字号到最小/最大、没东西可撤销/重做时，按钮会淡下去不再装能点，点它会告诉你为什么；字号到头再点也不闪退重建页面。数据保留，同签名覆盖。"
+  "versionCode": 52,
+  "versionName": "4.9",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.9/NovelWriter-v4.9.apk",
+  "notes": "v4.9：删了能当场撤销——移到回收站、删章、删书签/划线、删历史版、删书源后，底部提示条会停留 8 秒带「撤销」，点了恢复到原位置；移到回收站不再先弹确认。数据保留，同签名覆盖。"
 }
