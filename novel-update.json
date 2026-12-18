@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "4.7",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.7/NovelWriter-v4.7.apk",
-  "notes": "v4.7：数字和时间说人话了——全书字数改成 52.3万字 这种一眼能看懂的写法（单章字数仍是精确数字），更新时间按自然日显示昨天/前天，跨年的带年份。数据保留，同签名覆盖。"
+  "versionCode": 51,
+  "versionName": "4.8",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.8/NovelWriter-v4.8.apk",
+  "notes": "v4.8：到头了看得出来了——第一章的「上一章」、最后一章的「下一章」、字号到最小/最大、没东西可撤销/重做时，按钮会淡下去不再装能点，点它会告诉你为什么；字号到头再点也不闪退重建页面。数据保留，同签名覆盖。"
 }
