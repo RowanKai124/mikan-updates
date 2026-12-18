@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "4.9",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.9/NovelWriter-v4.9.apk",
-  "notes": "v4.9：删了能当场撤销——移到回收站、删章、删书签/划线、删历史版、删书源后，底部提示条会停留 8 秒带「撤销」，点了恢复到原位置；移到回收站不再先弹确认。数据保留，同签名覆盖。"
+  "versionCode": 53,
+  "versionName": "5.0",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v5.0/NovelWriter-v5.0.apk",
+  "notes": "v5.0：书架新增5本预置新书《三十岁后重新爱你》《槐花沟的月亮》《青锋红袖江湖夜》《青冥双修录》《汴河灯影里的夫妻》，首次打开自动出现，删了不复活。数据保留，同签名覆盖。"
 }
