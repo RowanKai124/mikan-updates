@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "4.6",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.6/NovelWriter-v4.6.apk",
-  "notes": "v4.6：弹层内容太高时不再悄悄截断——右侧有滚动细条、底部渐隐提示下面还有，滚到底自动消失，保存/取消按钮不会被藏起来找不到。数据保留，同签名覆盖。"
+  "versionCode": 50,
+  "versionName": "4.7",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.7/NovelWriter-v4.7.apk",
+  "notes": "v4.7：数字和时间说人话了——全书字数改成 52.3万字 这种一眼能看懂的写法（单章字数仍是精确数字），更新时间按自然日显示昨天/前天，跨年的带年份。数据保留，同签名覆盖。"
 }
