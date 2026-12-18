@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "4.5",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.5/NovelWriter-v4.5.apk",
-  "notes": "v4.5：状态提示不再只靠颜色——进行中●、完成✓、警告/失败⚠，写完/失败读屏会播报；回收站彻底删除、删此版、覆盖恢复等危险按钮的浅红字加深看得清，全 App 同一种危险样子。数据保留，同签名覆盖。"
+  "versionCode": 49,
+  "versionName": "4.6",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.6/NovelWriter-v4.6.apk",
+  "notes": "v4.6：弹层内容太高时不再悄悄截断——右侧有滚动细条、底部渐隐提示下面还有，滚到底自动消失，保存/取消按钮不会被藏起来找不到。数据保留，同签名覆盖。"
 }
