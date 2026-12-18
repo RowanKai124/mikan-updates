@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "4.3",
-  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.3/NovelWriter-v4.3.apk",
-  "notes": "v4.3：必填框空着点提交时，框本身变红、轻晃并自动聚焦，不再只有一闪而过的提示；打字后自动恢复。数据保留，同签名覆盖。"
+  "versionCode": 47,
+  "versionName": "4.4",
+  "apkUrl": "https://github.com/RowanKai124/mikan-updates/releases/download/novel-v4.4/NovelWriter-v4.4.apk",
+  "notes": "v4.4：长页（目录、设置、模型列表）滑动时右侧出现位置细条，停下自动淡出；翻深了右下角出现回到顶部按钮，点一下平滑回顶。短页不打扰。数据保留，同签名覆盖。"
 }
